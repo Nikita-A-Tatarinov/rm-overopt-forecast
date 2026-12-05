@@ -1,0 +1,22 @@
+# Python / uv
+__pycache__/
+*.pyc
+.venv/
+
+# Model downloads
+.hf_cache/
+
+# Large generated data (regenerate with scripts/s01-s04)
+data/
+
+# Trained models and PPO outputs; keep only each proxy RM's small metrics.json
+runs/*
+!runs/rm_*/
+runs/rm_*/*
+!runs/rm_*/metrics.json
+
+# Job logs and scratch output
+logs/*
+!logs/.keep
+*.log
+results_sim/
